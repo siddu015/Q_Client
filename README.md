@@ -17,7 +17,7 @@ A modern email client with quantum-resistant encryption for secure communication
 The project consists of two main components:
 
 1. **Backend (Rust)**: Provides the quantum encryption services, WebSocket communication, and API endpoints
-2. **Frontend (React + TypeScript)**: User interface with dark theme and responsive design
+2. **Frontend (React + TypeScript)**: User interface with dark theme and responsive designs
 
 ## Prerequisites
 
